@@ -1,0 +1,8 @@
+{
+  "workflow": "live.yml",
+  "sources": [
+    "data.sbb.ch"
+  ],
+  "max_age_hours": 36,
+  "expected_cron": "15 5 * * *"
+}
